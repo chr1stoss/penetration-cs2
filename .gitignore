@@ -1,0 +1,17 @@
+# CMake and IDE output
+/build/
+/build-*/
+/out/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/Testing/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.dll
+*.exe
